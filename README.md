@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/fanka5540/wallet-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 [![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/fanka5540/wallet-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
-**★☆☆☆☆ He sat on me at 2 a.m. buying an $89 air fryer, then charged me $12.99/month for a meditation app to calm down about money.**
+**★☆☆☆☆ He opens me hoping past-him hid cash, finds $3 and 14 receipts, then orders $46 of sushi because, quote, 'cooking is expensive.'**
 
 Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
 
