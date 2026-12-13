@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/fanka5540/wallet-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 [![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/fanka5540/wallet-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
-**★☆☆☆☆ Every group dinner, he puts the $286 tab on me 'for the points,' then collects $31.40 and three 'I got you next times.'**
+**★☆☆☆☆ He pays $18 a month to unlock heated seats already in his car. I've seen a lot in this pocket, but renting his own butt-warmer is new.**
 
 Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
 
