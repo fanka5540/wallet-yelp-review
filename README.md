@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/fanka5540/wallet-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 [![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/fanka5540/wallet-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
-**★☆☆☆☆ He opens me hoping past-him hid cash, finds $3 and 14 receipts, then orders $46 of sushi because, quote, 'cooking is expensive.'**
+**★☆☆☆☆ He pays a $16 delivery fee on a $9 burrito to 'save gas,' then drives to get boba. I live in his pocket and even I saw that coming.**
 
 Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
 

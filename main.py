@@ -4,16 +4,16 @@
 Rule: entry.txt must be one line of English, 1-199 characters: a
 tired wallet's Yelp-style review of its owner's spending, with
 star-rating energy and specifics only a wallet knows — the
-cash past-him never hid, the receipts, an impulse buy, and a
-tired but fond voice.
+owner's fake-economy math, priced to the dollar, in a tired
+but fond pocket-level voice.
 """
 
 from pathlib import Path
 
 LINE = (
-    "★☆☆☆☆ He opens me hoping past-him hid cash, finds $3 and "
-    "14 receipts, then orders $46 of sushi because, quote, "
-    "'cooking is expensive.'"
+    "★☆☆☆☆ He pays a $16 delivery fee on a $9 burrito to 'save "
+    "gas,' then drives to get boba. I live in his pocket and even I "
+    "saw that coming."
 )
 OUTPUT_PATH = "/output/entry.txt"
 
